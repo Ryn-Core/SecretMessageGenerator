@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secret Message Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Secret Message Generator</h1>
+            <nav class="tab-navigation">
+                <button class="tab-btn active" data-tab="encrypt">ENCRYPT</button>
+                <button class="tab-btn" data-tab="decrypt">DECRYPT</button>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Encrypt Section -->
+            <section id="encrypt-section" class="tab-content active">
+                <h2>Encrypt a Message</h2>
+                <div class="input-group">
+                    <label for="message-input">Message</label>
+                    <textarea id="message-input" placeholder="Enter your message here..."></textarea>
+                </div>
+                <button id="encrypt-btn" class="action-btn">ENCRYPT</button>
+                
+                <div class="output-group">
+                    <label for="encrypted-output">Encrypted Message</label>
+                    <textarea id="encrypted-output" readonly></textarea>
+                    <button id="copy-btn" class="copy-btn">COPY ENCRYPTED MESSAGE</button>
+                </div>
+                
+                <div id="keys-display" class="keys-display"></div>
+                <div id="encrypt-message" class="message"></div>
+            </section>
+
+            <!-- Decrypt Section -->
+            <section id="decrypt-section" class="tab-content">
+                <h2>Decrypt a Message</h2>
+                <div class="input-group">
+                    <label for="encrypted-input">Encrypted Message</label>
+                    <textarea id="encrypted-input" placeholder="Paste encrypted message here..."></textarea>
+                </div>
+                
+                <div class="keys-input-group">
+                    <label>Keys</label>
+                    <div class="keys-inputs">
+                        <input type="text" id="key1" placeholder="Key #1">
+                        <input type="text" id="key2" placeholder="Key #2">
+                        <input type="text" id="key3" placeholder="Key #3">
+                    </div>
+                </div>
+                
+                <button id="decrypt-btn" class="action-btn">DECRYPT</button>
+                
+                <div class="output-group">
+                    <textarea id="decrypted-output" readonly placeholder="Decrypted message will appear here..."></textarea>
+                </div>
+                
+                <p class="help-text">If the text is cut off, click on it and press the down arrow key.</p>
+                <div id="decrypt-message" class="message"></div>
+            </section>
+        </main>
+
+        <footer>
+            <p>This site uses cookies</p>
+            <p>Check out the <a href="https://chrome.google.com/webstore/detail/secret-message-generator/ipjelanlkjfnojofehmehngipjaljlbk" target="_blank">Chrome Extension</a></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
