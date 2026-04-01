@@ -1,5 +1,5 @@
 
-Built by https://www.blackbox.ai
+Built by Ryn-Core
 
 ---
 
@@ -13,7 +13,7 @@ To run the Secret Message Generator locally, follow these steps:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/secret-message-generator.git
+   git clone https://github.com/Ryn-Core/secret-message-generator.git
    ```
 2. Navigate to the project directory:
    ```bash
